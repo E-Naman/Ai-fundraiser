@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "AI Fundraiser Reels",
+    "slug": "ai-fundraiser-reels-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Select photos or clips to include in your fundraiser reel."
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow AI Fundraiser Reels to access your photos to build campaign videos."
+        }
+      ]
+    ]
+  }
+}
